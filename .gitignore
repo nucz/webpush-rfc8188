@@ -1,0 +1,17 @@
+.dub
+docs.json
+__dummy.html
+docs/
+/webpush-rfc8188
+webpush-rfc8188.so
+webpush-rfc8188.dylib
+webpush-rfc8188.dll
+webpush-rfc8188.a
+webpush-rfc8188.lib
+webpush-rfc8188-test-*
+*.exe
+*.pdb
+*.o
+*.obj
+*.lst
+*.dll

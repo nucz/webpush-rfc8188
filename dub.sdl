@@ -1,0 +1,8 @@
+name "webpush-rfc8188"
+description "RFC 8188 WEB PUSH IMPLEMENTATION"
+authors "Sergej Efimov"
+copyright "Copyright © 2025, Sergej Efimov"
+license "MIT"
+
+dependency "vibe-stream:tls" version="~>1.1.1"
+dependency "vibe-serialization" version="~>1.1.2"
